@@ -34,3 +34,8 @@ Mobile applications (specially Android apps) <br/>
 - As Java is close to C++ and C#, it makes it easy for programmers to switch to Java or vice versa
 </p>
 
+## How Java Works
+You write the code in `.java` file extension. <br/>
+When you run the code it converts the code into `.class` file as a compiled file.<br/>
+
+<img src="javarun.png">

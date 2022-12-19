@@ -1,4 +1,4 @@
-# Literals in Java
+# Literals in Java (Tutorial 2)
 
 ## What is Literals ?
 In Java, literals are the constant values that appear directly in the program. It can be assigned directly to a variable. Java has various types of literals. 

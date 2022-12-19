@@ -10,10 +10,10 @@ Wiki Contains the all Java Tutorials with Source Code Explanation. <br/>
 
 ### Introduction To Java :
 
-**What is Java?** <br/>
+#### **What is Java?** <br/>
 Java is a popular programming language, created in 1995. It is owned by Oracle, and more than 3 billion devices run Java.
 
-**It is used for:** <br/>
+#### **It is used for:** <br/>
 Mobile applications (specially Android apps) <br/> 
 - Desktop applications
 - Web applications
@@ -22,7 +22,7 @@ Mobile applications (specially Android apps) <br/>
 - Database connection
 - And much, much more!
 
-**Why Use Java?**
+#### **Why Use Java?**
 - Java works on different platforms (Windows, Mac, Linux, Raspberry Pi, etc.)
 - It is one of the most popular programming language in the world
 - It has a large demand in the current job market

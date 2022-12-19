@@ -40,4 +40,4 @@ Mobile applications (specially Android apps) <br/>
 You write the code in `.java` file extension. <br/>
 When you run the code it converts the code into `.class` file as a compiled file.<br/>
 
-<img src="javarun.png">
+<img src="https://ucarecdn.com/ebdbcae0-8f9e-459a-9b66-5e6ab9293f12/">

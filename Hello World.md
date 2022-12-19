@@ -65,9 +65,11 @@ It's Recommended to use IDE for java Like Eclipse, Intellij, Bluej, VSCode Edito
 ```
 javac filename.java
 ```
+<p align='justify'>
+
 If no Error then the file is compiled Successfully without any error.<br/>
 If any error comes then correct the error then try the command again.<br/>
-**After Compilation** run this command.
+**After Compilation** run this command. </p>
 ```
 java filename
 ```

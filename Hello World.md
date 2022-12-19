@@ -5,6 +5,7 @@
 In This Tutorial we will learn about some basics of java and **Hello World Program** in java.
 </p>
 
+***
 ## Comments :
 Comments are Essential in any Programming.
 1. Single Line comments : 
@@ -27,6 +28,7 @@ Comments are Essential in any Programming.
 */
 ```
 
+***
 ## Structure of Java Program 
 
 **Filename :** <br/>
@@ -42,6 +44,7 @@ class tutorial1 {
 See the Structure in this class `tutorial1` should be the name of your file. <br/>
 `public void main(String[] args){}` is the main method of the program It should be included in every java program like in **C** Program we write the code in `main()` function.
 
+***
 ## Hello World Program :
 ```
 public class Tut1 {
@@ -53,6 +56,7 @@ public class Tut1 {
 **Output :** <br/>
 Hello World
 
+***
 ## Running Java file 
 
 It's Recommended to use IDE for java Like Eclipse, Intellij, Bluej, VSCode Editor and etc.
@@ -69,6 +73,7 @@ java filename
 ```
 To run the compiled class file.
 
+***
 ## Reference : [Click Here](https://github.com/PrathameshDhande22/Java-Tutorial/blob/main/src/tutorial/Tut1.java)
 
  

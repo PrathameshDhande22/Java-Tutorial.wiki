@@ -6,6 +6,7 @@
 <p align="justify">
 Wiki Contains the all Java Tutorials with Source Code Explanation. <br/>
 
+***
 ## Let's Get's Started !
 
 ### Introduction To Java :
@@ -34,6 +35,7 @@ Mobile applications (specially Android apps) <br/>
 - As Java is close to C++ and C#, it makes it easy for programmers to switch to Java or vice versa
 </p>
 
+***
 ## How Java Works
 You write the code in `.java` file extension. <br/>
 When you run the code it converts the code into `.class` file as a compiled file.<br/>

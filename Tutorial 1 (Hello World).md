@@ -42,7 +42,8 @@ class tutorial1 {
 ```
 
 See the Structure in this class `tutorial1` should be the name of your file. <br/>
-`public void main(String[] args){}` is the main method of the program It should be included in every java program like in **C** Program we write the code in `main()` function.
+`public void main(String[] args){}` is the main method of the program It should be included in every java program like in **C** Program we write the code in `main()` function.<br/>
+`public` is the access modifier, `void` is the datatype of the method and `main()` is the name of the method, `String[] args` are the parameter passed to the main method.
 
 ***
 ## Hello World Program :

@@ -38,6 +38,7 @@ public class Tut3 {
 ```
 
 **Ouput :** <br/>
+```
 Enter a Number :
 2
 Entered Number is 2
@@ -47,6 +48,7 @@ Entered Name is :Prathamesh
 Enter Your Full Name :
 Prathamesh dhande
 Entered full Name is:Prathamesh dhande
+```
 
 ---
 
